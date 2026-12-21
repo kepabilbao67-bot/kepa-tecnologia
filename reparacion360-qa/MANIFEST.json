@@ -1,0 +1,15 @@
+{
+  "version": "V21",
+  "package": "SOURCE_CLEAN_QA.zip",
+  "sha256": "2CA2055B6F569BECDCEB3845F9F6F954F43832493E53A2AC1CFD75CE9E3F9BB4",
+  "bytes": 23147,
+  "app_files": 19,
+  "guided_procedures": 23,
+  "historical_pass": 162,
+  "download_sha_verified_on": "MOVE64",
+  "package_commit": "b1dc51be8293512aa943851796c877b7ef9ce4e1",
+  "status": "QA_ONLY",
+  "real_repairs": "BLOCKED",
+  "distribution_rights": "PENDING",
+  "production": false
+}
